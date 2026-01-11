@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Car Drive - Complete Game</title>
+  <link rel="stylesheet" href="../css/game.css">
+</head>
+<body>
+  <div id="gameContainer">
+    <canvas id="gameCanvas"></canvas>
+    
+    <div id="score">Score: 0</div>
+    
+    <div id="highScore" style="display: none;">🏆 High Score: 0</div>
+    
+    <div id="healthContainer" style="display: none;">
+      <div id="healthText">Health: 10/10</div>
+      <div id="healthBarBg">
+        <div id="healthBar"></div>
+      </div>
+    </div>
+    
+    <button id="endGameBtn" onclick="confirmEndGame()">End Game</button>
+    
+    <div id="startScreen">
+      <h1 id="gameTitle">🏎️ 3D Car Drive</h1>
+      <button id="playBtn" onclick="startGame()">🎮 PLAY GAME</button>
+      <div id="instructions">
+        <p>Use ← → arrow keys to move the car</p>
+        <p>Collect coins 🪙 for points</p>
+        <p>Don't miss coins or lose health! ❤️</p>
+        <p id="highScoreDisplay" style="color: #ffd700; font-size: 20px; margin-top: 15px;">🏆 High Score: 0</p>
+      </div>
+    </div>
+    
+    <div id="gameOverScreen">
+      <h2>💥 Game Over!</h2>
+      <div id="finalScore">Final Score: 0</div>
+      <div id="newHighScore" style="color: #ffd700; font-size: 20px; margin-bottom: 20px; display: none;">🎉 NEW HIGH SCORE! 🎉</div>
+      <button id="playAgainBtn" onclick="location.reload()">🔄 Play Again</button>
+    </div>
+  </div>
+
+  <script src="../js/game.js"> </script>
+</body>
+</html>
